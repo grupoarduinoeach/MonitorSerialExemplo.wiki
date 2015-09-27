@@ -14,3 +14,5 @@ Feitas as escolhas, Arduíno e computador se organizam para poder transmitir e r
 
 Em seus programas você pode incluir comandos para que em determinado ponto da execução ele mande uma mensagem através do monitor serial, servindo de indicação do que foi feito, do valor de variáveis, do estado de pinos (entrada, saída, low, high,...) etc. Isto é útil para informar às pessoas algo útil e para informar ao programador o que está acontecendo no seu programa e corrigir erros eventuais.
 
+Fisicamente (no Arduíno) o pino 0 é o de recepção de dados (RX) e o pino 1 é o de transmissão de dados (TX). Eles podem ser usados como entrada e saída digital, mas teriam que deixar de ser usados para comunicação. Podemos ligar outros circuitos a esses pinos, por exemplo um tranceptor (transmissor + receptor) bluetooth, ou um transceptor wifi, observando que o protocolo de comunicação é RS232. A ligação tem peculiaridades. Veja as instruções para evitar queimar os circuitos.
+
